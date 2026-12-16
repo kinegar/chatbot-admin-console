@@ -6,12 +6,27 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Chatbot Admin Console</title>
     <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
 </head>
 
 <body>
-    <h1>Chatbot Admin Console</h1>
+    <header>
+        <h1>Chatbot Admin</h1>
+        <button>Logout</button>
+    </header>
+    <nav class="sidebar">
+        <ul>
+            <li><a href="#" class="active" data-target="dashboard">Dashboard</a></li>
+            <li><a href="#" data-target="faqs">FAQs</a></li>
+            <li><a href="#" data-target="chat-test">Chat Test</a></li>
+            <li><a href="#" data-target="unrecognized">Unrecognized</a></li>
+        </ul>
+    </nav>
+    <main class="content">
+        <h2>Dashboard</h2>
+    </main>
 
-    <script src="app.js"></script>
+
 </body>
 
 </html>
