@@ -23,7 +23,106 @@
         </ul>
     </nav>
     <main class="content">
-        <h2>Dashboard</h2>
+        <section id="dashboard">...</section>
+        <section id="faqs">
+            <div class="section-header">
+                <h2>FAQs</h2>
+                <button>Add FAQ</button>
+            </div>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Question</th>
+                        <th>Keywords</th>
+                        <th>Category</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Bagaimana cara cek status pengajuan?</td>
+                        <td>status, pengajuan, cek</td>
+                        <td>Pengajuan</td>
+                        <td><span class="badge active">Active</span></td>
+                        <td>
+                            <div class="actions">
+                                <button class="action edit">Edit</button><button class="action delete">Delete</button>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Berapa lama proses pencairan dana?</td>
+                        <td>pencairan, dana, lama</td>
+                        <td>Pencairan</td>
+                        <td><span class="badge active">Active</span></td>
+                        <td>
+                            <div class="actions">
+                                <button class="action edit">Edit</button><button class="action delete">Delete</button>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Bagaimana cara mengubah nomor HP?</td>
+                        <td>ubah, nomor, hp</td>
+                        <td>Akun</td>
+                        <td><span class="badge inactive">Inactive</span></td>
+                        <td>
+                            <div class="actions">
+                                <button class="action edit">Edit</button><button class="action delete">Delete</button>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Bagaimana cara melaporkan pengaduan?</td>
+                        <td>pengaduan, lapor, keluhan</td>
+                        <td>Pengaduan</td>
+                        <td><span class="badge active">Active</span></td>
+                        <td>
+                            <div class="actions">
+                                <button class="action edit">Edit</button><button class="action delete">Delete</button>
+                            </div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            <div class="form-card">
+                <form>
+                    <div class="form-group">
+                        <label for="question">Question</label>
+                        <input id="question" type="text" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="keywords">Keywords</label>
+                        <input id="keywords" type="text" placeholder="comma separated, e.g. status, pengajuan"
+                            required />
+                    </div>
+                    <div class="form-group">
+                        <label for="answer">Answer</label>
+                        <textarea id="answer" rows="4" required></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="category">Category</label>
+                        <select id="category" required>
+                            <option value="">-- Choose category --</option>
+                            <option value="pengajuan">Pengajuan</option>
+                            <option value="pencairan">Pencairan</option>
+                            <option value="akun">Akun</option>
+                            <option value="pengaduan">Pengaduan</option>
+                        </select>
+                    </div>
+                    <div class="form-group checkbox-group">
+                        <input id="active" type="checkbox" />
+                        <label for="active">Active</label>
+                    </div>
+                    <button type="submit">Save</button>
+                    <button type="reset">Cancel</button>
+                </form>
+            </div>
+        </section>
+        <section id="chat-test">...</section>
+        <section id="unrecognized">...</section>
     </main>
 
 

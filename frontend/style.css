@@ -58,3 +58,106 @@ header h1 {
     grid-area: content;
     padding: 26px;
 }
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 10px;
+    text-align: left;
+}
+
+tbody tr {
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background-color: #7898b7;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #d5dbdb;
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    display: block;
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font: inherit;
+}
+
+.form-group.checkbox-group {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.form-group.checkbox-group input,
+.form-group.checkbox-group label {
+    width: auto;
+    margin: 0;
+    display: inline;
+}
+
+.badge {
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    display: inline-block;
+}
+
+.badge.active {
+    background-color: rgb(8, 230, 8);
+    color: rgb(1, 70, 1);
+}
+
+.badge.inactive {
+    background-color: rgb(203, 200, 200);
+    color: rgb(105, 104, 104);
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.form-card {
+    border: 1px solid #ccc;
+    border-radius: 14px;
+    padding: 12px 12px;
+    margin-top: 12px;
+}
+
+.actions {
+    display: flex;
+    gap: 8px;
+}
+
+.action {
+    padding: 4px 4px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.action.delete {
+    background-color: rgb(221, 79, 79);
+}
