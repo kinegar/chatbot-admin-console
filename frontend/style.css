@@ -186,6 +186,15 @@ button {
     color: white;
 }
 
+/* --- Paging ---*/
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-top: 16px;
+}
+
 /* ==========================================
    4. PAGE-SPECIFIC  
    ========================================== */
@@ -196,4 +205,64 @@ button {
     justify-content: space-between;
     align-items: center;
     margin-bottom: 12px;
+}
+
+/* --- Chat Test ---*/
+.chat-messages {
+    display: flex;
+    flex-direction: column;
+    height: 400px;
+    overflow-y: auto;
+    gap: 8px;
+    padding: 12px;
+}
+
+.message {
+    max-width: 70%;
+    padding: 12px 12px;
+    border-radius: 12px;
+    overflow-wrap: anywhere;
+}
+
+.message.user {
+    align-self: flex-end;
+    background-color: var(--color-primary);
+    color: white;
+}
+
+.message.bot {
+    background-color: var(--color-bg-light);
+}
+
+.message small {
+    display: block;
+    margin-top: 2px;
+    font-size: 0.75rem;
+    opacity: 0.7;
+}
+
+.chat-box {
+    border: 1px solid var(--color-border);
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.chat-box h2 {
+    padding: 12px;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.chat-input {
+    display: flex;
+    gap: 8px;
+    padding: 12px;
+    border-top: 1px solid var(--color-border);
+}
+
+.chat-input input {
+    flex: 1;
+    padding: 8px 10px;
+    border: 1px solid var(--color-border);
+    border-radius: 4px;
+    font: inherit;
 }
