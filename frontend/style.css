@@ -17,6 +17,14 @@
 }
 
 body {
+    font-family: system-ui, sans-serif;
+}
+
+/* ==========================================
+   2. LAYOUT  (the page skeleton)
+   ========================================== */
+
+.app-layout {
     height: 100vh;
     display: grid;
     grid-template-columns: 220px 1fr;
@@ -24,12 +32,7 @@ body {
     grid-template-areas:
         "header header"
         "sidebar content";
-    font-family: system-ui, sans-serif;
 }
-
-/* ==========================================
-   2. LAYOUT  (the page skeleton)
-   ========================================== */
 
 header {
     grid-area: header;
@@ -161,11 +164,10 @@ tbody tr:nth-child(even) {
 
 /* --- Cards --- */
 
-.form-card {
+.card {
     border: 1px solid var(--color-border);
     border-radius: 14px;
     padding: 12px 12px;
-    margin-top: 12px;
 }
 
 /* --- Buttons --- */
@@ -205,6 +207,11 @@ button {
     justify-content: space-between;
     align-items: center;
     margin-bottom: 12px;
+}
+
+/* --- Form ---*/
+.form-card {
+    margin-top: 12px;
 }
 
 /* --- Chat Test ---*/
@@ -265,4 +272,65 @@ button {
     border: 1px solid var(--color-border);
     border-radius: 4px;
     font: inherit;
+}
+
+/* --- Dashboard ---*/
+
+.stats {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.stat-card {
+    flex: 1;
+    min-width: 180px;
+}
+
+.stat-card span {
+    color: gray;
+    display: block;
+}
+
+.stat-card strong {
+    font-size: 2rem;
+    display: block;
+}
+
+.chart-placeholder {
+    margin-top: 12px;
+    height: 300px;
+    border: 2px dashed var(--color-border);
+    border-radius: 14px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: gray;
+}
+
+/* --- Login --- */
+
+.login-page {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--color-bg-light);
+}
+
+.login-card {
+    padding: 24px;
+    width: 100%;
+    max-width: 360px;
+    background-color: white;
+}
+
+.login-card form button {
+    width: 100%;
+}
+
+.login-card small {
+    display: block;
+    margin-bottom: 20px;
+    color: gray;
 }
