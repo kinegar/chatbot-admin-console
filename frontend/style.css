@@ -78,6 +78,14 @@ header h1 {
     padding: 26px;
 }
 
+.content section {
+    display: none;
+}
+
+.content section.active {
+    display: block;
+}
+
 /* ==========================================
    3. COMPONENTS  (reusable pieces)
    ========================================== */
